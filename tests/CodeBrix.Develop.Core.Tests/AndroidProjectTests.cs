@@ -38,7 +38,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("App/App.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
                 <OutputType>Exe</OutputType>
                 <ApplicationId>com.codebrix.simpledebugapp</ApplicationId>
               </PropertyGroup>
@@ -74,7 +74,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Multi/Multi.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFrameworks>net10.0;net10.0-android36.1</TargetFrameworks>
+                <TargetFrameworks>net10.0;net11.0-android37.1</TargetFrameworks>
               </PropertyGroup>
             </Project>
             """);
@@ -95,7 +95,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Old/Old.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
               </PropertyGroup>
             </Project>
             """);
@@ -113,7 +113,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Both/Both.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
                 <ApplicationId>com.example.current</ApplicationId>
               </PropertyGroup>
             </Project>
@@ -128,7 +128,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Bare/Bare.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
               </PropertyGroup>
             </Project>
             """);
@@ -143,7 +143,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Broken/Broken.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
               </PropertyGroup>
             </Project>
             """);
@@ -162,7 +162,7 @@ public class AndroidProjectTests : IDisposable
         var csproj = WriteFile("Sample/SimpleDebugApp.csproj", """
             <Project Sdk="Microsoft.NET.Sdk">
               <PropertyGroup>
-                <TargetFramework>net10.0-android36.1</TargetFramework>
+                <TargetFramework>net11.0-android37.1</TargetFramework>
                 <SupportedOSPlatformVersion>33</SupportedOSPlatformVersion>
                 <OutputType>Exe</OutputType>
                 <ApplicationId>com.codebrix.simpledebugapp</ApplicationId>

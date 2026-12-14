@@ -16,7 +16,7 @@
   <ItemGroup>
     <PackageReference Include="CodeBrix.Develop.UI" Version="1.0.250.77" />
     <PackageReference Include="CodeBrix.SSH.MitLicenseForever" Version="1.0.250.24" />
-    <PackageReference Include="CodeBrix.Terminal.MitLicenseForever" Version="1.0.275.130" />
+    <PackageReference Include="CodeBrix.Terminal.MitLicenseForever" Version="1.0.284.1067" />
   </ItemGroup>
 
   <ItemGroup>

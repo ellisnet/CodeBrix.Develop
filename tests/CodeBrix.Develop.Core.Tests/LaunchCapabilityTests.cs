@@ -50,7 +50,7 @@ public class LaunchCapabilityTests : IDisposable
     }
 
     [Theory]
-    [InlineData("net10.0-android36.1")]
+    [InlineData("net11.0-android37.1")]
     [InlineData("net10.0-android35.0")]
     [InlineData("net9.0-android35.0")]
     public void A_dotnet_10_or_older_android_project_cannot_be_debugged(string targetFramework)
@@ -64,7 +64,7 @@ public class LaunchCapabilityTests : IDisposable
     }
 
     [Theory]
-    [InlineData("net11.0-android37.0")]
+    [InlineData("net11.0-android37.1")]
     [InlineData("net12.0-android38.0")]
     public void A_dotnet_11_or_newer_android_project_can_be_debugged(string targetFramework)
     {
@@ -81,8 +81,8 @@ public class LaunchCapabilityTests : IDisposable
     public void The_android_runtime_version_is_the_whole_of_the_android_rule()
     {
         //Act — the same project shape either side of the CoreCLR boundary
-        var ten = LaunchCapability.Debugging(ProjectTargeting("net10.0-android36.1"));
-        var eleven = LaunchCapability.Debugging(ProjectTargeting("net11.0-android37.0"));
+        var ten = LaunchCapability.Debugging(ProjectTargeting("net11.0-android37.1"));
+        var eleven = LaunchCapability.Debugging(ProjectTargeting("net11.0-android37.1"));
 
         //Assert — one refusal is left, and it is about the RUNTIME
         ten.CanDebug.Should().BeFalse();

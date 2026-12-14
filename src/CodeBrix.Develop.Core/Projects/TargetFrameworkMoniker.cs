@@ -11,7 +11,7 @@ using System.Globalization;
 namespace CodeBrix.Develop.Core.Projects;
 
 /// <summary>
-/// A parsed target framework moniker such as "net10.0", "net11.0-android37.0"
+/// A parsed target framework moniker such as "net10.0", "net11.0-android37.1"
 /// or "net10.0-windows10.0.19041.0".
 /// </summary>
 /// <remarks>
@@ -35,7 +35,7 @@ public sealed class TargetFrameworkMoniker
     /// <summary>The moniker exactly as the project declared it.</summary>
     public string Moniker { get; }
 
-    /// <summary>The .NET version, e.g. 10.0 for "net10.0-android36.1".</summary>
+    /// <summary>The .NET version, e.g. 11.0 for "net11.0-android37.1".</summary>
     public Version FrameworkVersion { get; }
 
     /// <summary>
@@ -45,7 +45,7 @@ public sealed class TargetFrameworkMoniker
     public string PlatformIdentifier { get; }
 
     /// <summary>
-    /// The target platform version, e.g. 37.0 for "net11.0-android37.0", or
+    /// The target platform version, e.g. 37.1 for "net11.0-android37.1", or
     /// null when the moniker names a platform without a version, or no
     /// platform at all.
     /// </summary>
@@ -121,7 +121,7 @@ public sealed class TargetFrameworkMoniker
 
     /// <summary>
     /// Parses a moniker into an invariant-culture display string of its parts,
-    /// used in messages: "net11.0-android37.0" reads as ".NET 11.0 / android 37.0".
+    /// used in messages: "net11.0-android37.1" reads as ".NET 11.0 / android 37.1".
     /// </summary>
     public string Describe()
         => PlatformIdentifier.Length == 0

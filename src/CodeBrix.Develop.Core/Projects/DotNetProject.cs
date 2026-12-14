@@ -124,7 +124,7 @@ public class DotNetProject
 
     /// <summary>
     /// Whether the project targets Android (a target framework such as
-    /// "net10.0-android36.1"). An Android app is installed and started on a
+    /// "net11.0-android37.1"). An Android app is installed and started on a
     /// device rather than run locally, so Run and Stop both have to reach the
     /// device — see <see cref="Android.AndroidDebugBridge"/>.
     /// </summary>
